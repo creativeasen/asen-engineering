@@ -18,7 +18,7 @@ Every row was checked on an official source (see `sources.md`). Each row needs a
 | Item | Use | Latest seen | Notes | Source | Verified |
 | --- | --- | --- | --- | --- | --- |
 | React | 19.x | 19.3.1 | Critical RSC RCE (CVE-2026-126187): react-server-dom-webpack/turbopack/parcel fixed in 19.0.9, 19.1.10, 19.2.9, 19.3.1. Only apps using React Server Components are affected. | https://github.com/advisories/GHSA-xqc2-xf4c-x3h3 | 2026-11-11 |
-| Vite | 8.x | 8.4.0 | | https://registry.npmjs.org/vite/latest | 2026-11-29 |
+| Vite | 8.x | 8.4.4 | Critical dev-server RCE (CVE-2026-140097, GHSA-p4f5-76q4-ffq7): only dev servers exposed with `--host` / `server.host` are affected. Fixed in 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6; 8.4.x is not in the affected ranges. Never expose the dev server to untrusted networks. | https://github.com/advisories/GHSA-p4f5-76q4-ffq7 | 2026-12-17 |
 | Tailwind CSS | 4.x with `@tailwindcss/vite` | 4.3.5 | | https://registry.npmjs.org/tailwindcss/latest | 2026-11-29 |
 | Expo (mobile) | SDK 57 | 58.1.0 | SDK 58 is the latest; new projects stay on SDK 57 until a reviewer approves the major upgrade (needs-aakash). Secrets on device: `expo-secure-store`. | https://registry.npmjs.org/expo/latest | 2026-11-29 |
 
