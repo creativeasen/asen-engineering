@@ -17,7 +17,7 @@ Every row was checked on an official source (see `sources.md`). Each row needs a
 
 | Item | Use | Latest seen | Notes | Source | Verified |
 | --- | --- | --- | --- | --- | --- |
-| React | 19.x | 19.3.1 | Critical RSC RCE (CVE-2026-126187): react-server-dom-webpack/turbopack/parcel fixed in 19.0.9, 19.1.10, 19.2.9, 19.3.1. Only apps using React Server Components are affected. | https://github.com/advisories/GHSA-xqc2-xf4c-x3h3 | 2026-11-11 |
+| React | 19.x | 19.3.1 | Critical RSC RCE (CVE-2026-126187): react-server-dom-webpack/turbopack/parcel fixed in 19.0.9, 19.1.10, 19.2.9, 19.3.1. Only apps using React Server Components are affected. | https://github.com/advisories/GHSA-xqc2-xf4c-x3h3 ; https://registry.npmjs.org/react/latest | 2026-12-20 |
 | Vite | 8.x | 8.4.0 | | https://registry.npmjs.org/vite/latest | 2026-11-29 |
 | Tailwind CSS | 4.x with `@tailwindcss/vite` | 4.3.5 | | https://registry.npmjs.org/tailwindcss/latest | 2026-11-29 |
 | Expo (mobile) | SDK 57 | 58.1.0 | SDK 58 is the latest; new projects stay on SDK 57 until a reviewer approves the major upgrade (needs-aakash). Secrets on device: `expo-secure-store`. | https://registry.npmjs.org/expo/latest | 2026-11-29 |
@@ -26,7 +26,7 @@ Every row was checked on an official source (see `sources.md`). Each row needs a
 
 | Item | Use | Latest seen | Notes | Source | Verified |
 | --- | --- | --- | --- | --- | --- |
-| FastAPI | 0.141.x | 0.165.0 | For Python HTTP services and webhook receivers. Latest is 0.162.x; the 0.141.x baseline is behind, so review before the next bump (needs-aakash). | https://pypi.org/project/fastapi/ | 2026-11-29 |
+| FastAPI | 0.141.x | 0.165.0 | For Python HTTP services and webhook receivers. Latest is 0.165.x; the 0.141.x baseline is behind, so review before the next bump (needs-aakash). | https://pypi.org/project/fastapi/ | 2026-11-29 |
 | httpx | 0.28.x | 0.29.0 | HTTP client with timeouts. 0.29.x is out; 0.28.x stays the baseline until reviewed (needs-aakash). | https://pypi.org/project/httpx/ | 2026-11-29 |
 | aiogram (Telegram) | 3.x | 3.34.0 | Async Telegram bots. `python-telegram-bot` 22.8 is also current. | https://pypi.org/project/aiogram/ | 2026-11-29 |
 | pip-audit | 2.x | 2.10.1 | Dependency audit in CI. | https://pypi.org/project/pip-audit/ | 2026-11-29 |
@@ -56,7 +56,7 @@ Every row was checked on an official source (see `sources.md`). Each row needs a
 | Shopify API library | `@shopify/shopify-api` 15.x | 15.1.2 | | https://registry.npmjs.org/@shopify%2Fshopify-api/latest | 2026-11-29 |
 | Shopify CLI | `@shopify/cli` 4.x | 5.1.0 | 5.x is a new major; stay on 4.x until reviewed (needs-aakash). | https://registry.npmjs.org/@shopify%2Fcli/latest | 2026-11-29 |
 | Resend | `resend` 6.x | 6.41.0 | Transactional email. | https://registry.npmjs.org/resend/latest | 2026-11-29 |
-| Anthropic SDK (JS) | `@anthropic-ai/sdk` | 1.7.0 (1.0.0 published 2026-10-21) | Model choice: see `models.md`. 1.x is a new major version (npm registry): read its migration notes before upgrading existing projects (needs-aakash). Sonnet 4.5 is deprecated in the client ([v0.131.0 release notes](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v0.131.0)). | https://registry.npmjs.org/@anthropic-ai%2Fsdk/latest | 2026-11-10 |
+| Anthropic SDK (JS) | `@anthropic-ai/sdk` | 1.23.0 (1.0.0 published 2026-10-21) | Model choice: see `models.md`. 1.x is a new major version (npm registry): read its migration notes before upgrading existing projects (needs-aakash). Sonnet 4.5 is deprecated in the client ([v0.131.0 release notes](https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v0.131.0)). | https://registry.npmjs.org/@anthropic-ai%2Fsdk/latest | 2026-12-20 |
 | Anthropic SDK (Python) | `anthropic` | 2.14.0 | | https://pypi.org/project/anthropic/ | 2026-11-29 |
 
 ## Hosting and edge
